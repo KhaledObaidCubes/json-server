@@ -3,7 +3,8 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "start": "npx json-server db.json",
+    "start": "npx json-server -p 3001 db.json",
+    "start:II": "npx json-server birds.json",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
